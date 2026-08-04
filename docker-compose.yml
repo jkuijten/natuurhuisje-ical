@@ -1,0 +1,15 @@
+services:
+  natuurhuisje-ical:
+    build: .
+    image: natuurhuisje-ical:latest
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ical-data:/data
+
+volumes:
+  ical-data:

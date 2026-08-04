@@ -1,0 +1,21 @@
+{
+  "name": "natuurhuisje-ical",
+  "version": "1.0.0",
+  "description": "Availability-only iCal bridge for natuurhuisje.nl listings",
+  "license": "MIT",
+  "private": true,
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "ical-generator": "^7.2.0",
+    "node-cron": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
